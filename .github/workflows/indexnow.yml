@@ -1,0 +1,59 @@
+name: Notify IndexNow (Bing / Search Engines)
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  submit-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Wait for GitHub Pages deployment
+        run: sleep 90
+
+      - name: Submit sitemap URLs to IndexNow
+        run: |
+          python3 - <<'EOF'
+          import json
+          import urllib.request
+          import urllib.error
+          import xml.etree.ElementTree as ET
+
+          KEY = "4f8c2e9a7b1d4c6e8a3f5b2d9e1c7a4b"
+          HOST = "invamax.com"
+          KEY_LOCATION = f"https://{HOST}/{KEY}.txt"
+
+          tree = ET.parse("sitemap.xml")
+          root = tree.getroot()
+          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          urls = [el.text.strip() for el in root.findall(".//sm:loc", ns) if el.text]
+
+          if not urls:
+              urls = [f"https://{HOST}/", f"https://{HOST}/en/"]
+
+          payload = {
+              "host": HOST,
+              "key": KEY,
+              "keyLocation": KEY_LOCATION,
+              "urlList": urls,
+          }
+
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=json.dumps(payload).encode("utf-8"),
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST",
+          )
+
+          try:
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  print(f"IndexNow submitted {len(urls)} URLs — HTTP {resp.status}")
+          except urllib.error.HTTPError as e:
+              body = e.read().decode("utf-8", errors="ignore")
+              raise SystemExit(f"IndexNow failed: HTTP {e.code} — {body}")
+          EOF
