@@ -151,56 +151,103 @@ var INVAMAX_TOOLKIT_STORE = (function () {
                 "title": "Understanding Lean Manufacturing in 10 Minutes",
                 "desc": "Explore Lean Manufacturing thinking—from the 5 core principles and identifying the 8 wastes to selecting improvement tools and applying them on the factory floor.",
                 "highlights": [
-                    "What is Lean Manufacturing? The true essence of lean production.",
-                    "Distinguishing Value-Added (VA), Necessary Non-Value-Added (NNVA), and Non-Value-Added (NVA) activities.",
-                    "The 5 Lean Principles: Value, Value Stream, Flow, Pull, and Perfection.",
-                    "The 8 common types of waste in manufacturing.",
-                    "Core improvement tools: 5S, Kaizen, Kanban, VSM, SMED, Poka-Yoke, TPM, and 5 Why.",
-                    "Real production line examples & how to start implementing Lean in your enterprise."
+                        "What is Lean Manufacturing? The true essence of lean production.",
+                        "Distinguishing Value-Added (VA), Necessary Non-Value-Added (NNVA), and Non-Value-Added (NVA) activities.",
+                        "The 5 Lean Principles: Value, Value Stream, Flow, Pull, and Perfection.",
+                        "The 8 common types of waste in manufacturing.",
+                        "Core improvement tools: 5S, Kaizen, Kanban, VSM, SMED, Poka-Yoke, TPM, and 5 Why.",
+                        "Real production line examples & how to start implementing Lean in your enterprise."
                 ],
                 "thumbnail": "assets/images/resources/vid-intro.jpg?v=2",
                 "duration": "11:07",
-                "views": "32K views",
-                "timeAgo": "1 week ago",
-                "videoUrl": "https://youtu.be/tpELxjjICmg?si=Rk9NVqYH78HhbirR",
+                "views": "93 views",
+                "timeAgo": "Oct 30, 2026",
+                "videoUrl": "https://www.youtube.com/watch?v=tpELxjjICmg",
                 "status": "published",
                 "createdAt": "2026-10-30"
         },
         {
-                "id": "vid-5-loi-thuong-gap",
-                "title": "5 Common Pitfalls When Implementing Kaizen in Factories",
-                "desc": "Analyzing common mistakes that cause Kaizen and 5S initiatives to lose momentum and how to sustain continuous improvement.",
-                "thumbnail": "assets/images/resources/vid-mistakes.jpg",
-                "duration": "18:20",
-                "views": "24K views",
-                "timeAgo": "3 weeks ago",
-                "videoUrl": "https://youtube.com/@invamax?si=5aj2VVcbw5KCaFhI",
+                "id": "vid-factory-autonomy",
+                "title": "What Is Factory Autonomy? The Self-Sustaining Plant Model",
+                "desc": "Introducing INVAMAX's Factory Autonomy model—building lean, self-organizing, self-coordinating manufacturing plants with minimal key-person dependency.",
+                "highlights": [
+                        "Management bottlenecks when scaling and how Factory Autonomy differs from full automation.",
+                        "3 foundational pillars: Lean thinking, Wu Wei governance philosophy, and digital technology.",
+                        "3 core values: Lean – Proactive – Effective.",
+                        "4 operational pillars: People, Process, Technology, and Data."
+                ],
+                "thumbnail": "https://i.ytimg.com/vi/Jlz1_xgSBGg/maxresdefault.jpg",
+                "duration": "09:03",
+                "views": "24 views",
+                "timeAgo": "Nov 27, 2026",
+                "videoUrl": "https://www.youtube.com/watch?v=Jlz1_xgSBGg",
                 "status": "published",
-                "createdAt": "2026-09-28"
+                "createdAt": "2026-11-27"
         },
         {
-                "id": "vid-ai-du-bao-san-xuat",
-                "title": "AI Applications in Manufacturing Demand & Scheduling",
-                "desc": "How to leverage data and artificial intelligence to improve demand forecasting accuracy, production scheduling, and inventory optimization.",
-                "thumbnail": "assets/images/resources/vid-ai-pred.jpg",
-                "duration": "15:10",
-                "views": "18K views",
-                "timeAgo": "1 month ago",
-                "videoUrl": "https://youtube.com/@invamax?si=5aj2VVcbw5KCaFhI",
+                "id": "vid-invamax-pioneer",
+                "title": "INVAMAX — Pioneer in Factory Operations Management in Vietnam",
+                "desc": "Corporate overview of INVAMAX and the philosophy \"Solid Foundation – Effortless Operations\": solving plant governance bottlenecks, 3 core solutions, and real factory results.",
+                "highlights": [
+                        "Common operational governance bottlenecks facing modern factories.",
+                        "3 core solutions: Operational Restructuring, Direct Factory Operations, and Digital Management.",
+                        "Hands-on capabilities and measurable improvement outcomes from real projects."
+                ],
+                "thumbnail": "https://i.ytimg.com/vi/6_6-MhMKeJw/maxresdefault.jpg",
+                "duration": "04:32",
+                "views": "144 views",
+                "timeAgo": "Nov 18, 2026",
+                "videoUrl": "https://www.youtube.com/watch?v=6_6-MhMKeJw",
                 "status": "published",
-                "createdAt": "2026-09-19"
+                "createdAt": "2026-11-18"
         },
         {
-                "id": "vid-xay-dung-cost-down",
-                "title": "How to Build a Sustainable Cost Down Governance System",
-                "desc": "Methodology for establishing consumption standards, identifying waste, and organizing an effective manufacturing cost-reduction program.",
-                "thumbnail": "assets/images/resources/vid-costdown-sys.jpg",
-                "duration": "10:45",
-                "views": "21K views",
-                "timeAgo": "1 month ago",
-                "videoUrl": "https://youtube.com/@invamax?si=5aj2VVcbw5KCaFhI",
+                "id": "vid-8-loai-lang-phi",
+                "title": "The 8 Types of Waste in Manufacturing",
+                "desc": "Quickly identify the 8 classic shopfloor wastes (Gemba)—from inventory, waiting, and excess motion to underutilized frontline talent and Kaizen ideas.",
+                "highlights": [
+                        "The 7 classic Lean wastes: Inventory, Waiting, Transportation, Motion, Overprocessing, Overproduction, and Defects.",
+                        "The 8th waste in modern Lean: underutilizing frontline workers' skills and improvement ideas."
+                ],
+                "thumbnail": "https://i.ytimg.com/vi/jlvNbLB5gq0/hqdefault.jpg",
+                "duration": "01:20",
+                "views": "56 views",
+                "timeAgo": "Nov 04, 2026",
+                "videoUrl": "https://www.youtube.com/watch?v=jlvNbLB5gq0",
                 "status": "published",
-                "createdAt": "2026-09-15"
+                "createdAt": "2026-11-04"
+        },
+        {
+                "id": "vid-chu-ky-60-giay",
+                "title": "60-Second Cycle: Why Only 35 Seconds Create Real Value?",
+                "desc": "A 60-second Time Study breakdown revealing 35s of direct value-added work vs. 25s of waste—showing how Lean cuts up to 42% of cycle time without rushing workers.",
+                "highlights": [
+                        "Breaking down 58% value-added time vs. 42% hidden waste in a single work cycle.",
+                        "Applying ergonomics, equipment synchronization, and standardized work to boost productivity."
+                ],
+                "thumbnail": "https://i.ytimg.com/vi/V7cK-1tAQkc/hqdefault.jpg",
+                "duration": "00:50",
+                "views": "84 views",
+                "timeAgo": "Nov 03, 2026",
+                "videoUrl": "https://www.youtube.com/watch?v=V7cK-1tAQkc",
+                "status": "published",
+                "createdAt": "2026-11-03"
+        },
+        {
+                "id": "vid-nha-may-ban-ron",
+                "title": "Is a BUSY Factory Always an EFFICIENT Factory?",
+                "desc": "Why do factories running constant overtime still struggle with thin margins? Discover 5 invisible wastes consuming up to 85% of time and cost, and how Lean restores flow.",
+                "highlights": [
+                        "Distinguishing busyness from real value-creating efficiency.",
+                        "5 invisible shopfloor wastes eroding factory profitability."
+                ],
+                "thumbnail": "https://i.ytimg.com/vi/_vWVqbsVpAw/hqdefault.jpg",
+                "duration": "00:39",
+                "views": "119 views",
+                "timeAgo": "Nov 02, 2026",
+                "videoUrl": "https://www.youtube.com/watch?v=_vWVqbsVpAw",
+                "status": "published",
+                "createdAt": "2026-11-02"
         }
 ];
 
@@ -337,62 +384,109 @@ var INVAMAX_TOOLKIT_STORE = (function () {
     // Dữ liệu mặc định 4 video học nhanh tiếng Việt
     const DEFAULT_VIDEOS_VI = [
         {
-            id: 'vid-lean-intro-12p',
-            title: 'Hiểu về Lean Manufacturing trong 10 phút',
-            desc: 'Tìm hiểu tư duy Lean Manufacturing từ 5 nguyên lý nền tảng, cách nhận diện 8 loại lãng phí đến lựa chọn công cụ cải tiến và ứng dụng thực tế trong nhà máy.',
-            highlights: [
-                'Lean Manufacturing là gì? Bản chất của sản xuất tinh gọn.',
-                'Phân biệt hoạt động tạo giá trị (VA), cần thiết nhưng không tạo giá trị (NNVA) và không tạo giá trị (NVA).',
-                '5 nguyên lý Lean: Value, Value Stream, Flow, Pull và Perfection.',
-                '8 loại lãng phí thường gặp trong sản xuất.',
-                'Các công cụ cải tiến: 5S, Kaizen, Kanban, VSM, SMED, Poka-Yoke, TPM và 5 Why.',
-                'Ví dụ ứng dụng Lean trong dây chuyền sản xuất & cách bắt đầu triển khai tại doanh nghiệp.'
-            ],
-            thumbnail: 'assets/images/resources/vid-intro.jpg?v=2',
-            duration: '11:07',
-            views: '32K lượt xem',
-            timeAgo: '1 tuần trước',
-            videoUrl: 'https://youtu.be/tpELxjjICmg?si=Rk9NVqYH78HhbirR',
-            status: 'published',
-            createdAt: '2026-10-30'
+                "id": "vid-lean-intro-12p",
+                "title": "Hiểu về Lean Manufacturing trong 10 phút",
+                "desc": "Tìm hiểu tư duy Lean Manufacturing từ 5 nguyên lý nền tảng, cách nhận diện 8 loại lãng phí đến lựa chọn công cụ cải tiến và ứng dụng thực tế trong nhà máy.",
+                "highlights": [
+                        "Lean Manufacturing là gì? Bản chất của sản xuất tinh gọn.",
+                        "Phân biệt hoạt động tạo giá trị (VA), cần thiết nhưng không tạo giá trị (NNVA) và không tạo giá trị (NVA).",
+                        "5 nguyên lý Lean: Value, Value Stream, Flow, Pull và Perfection.",
+                        "8 loại lãng phí thường gặp trong sản xuất.",
+                        "Các công cụ cải tiến: 5S, Kaizen, Kanban, VSM, SMED, Poka-Yoke, TPM và 5 Why.",
+                        "Ví dụ ứng dụng Lean trong dây chuyền sản xuất & cách bắt đầu triển khai tại doanh nghiệp."
+                ],
+                "thumbnail": "assets/images/resources/vid-intro.jpg?v=2",
+                "duration": "11:07",
+                "views": "93 lượt xem",
+                "timeAgo": "30/10/2026",
+                "videoUrl": "https://www.youtube.com/watch?v=tpELxjjICmg",
+                "status": "published",
+                "createdAt": "2026-10-30"
         },
         {
-            id: 'vid-5-loi-thuong-gap',
-            title: '5 lỗi thường gặp khi triển khai cải tiến tại nhà máy',
-            desc: 'Phân tích những sai lầm phổ biến khiến phong trào Kaizen, 5S nhanh chóng hạ nhiệt và cách khắc phục để duy trì cải tiến bền vững.',
-            thumbnail: 'assets/images/resources/vid-mistakes.jpg',
-            duration: '18:20',
-            views: '24K lượt xem',
-            timeAgo: '3 tuần trước',
-            videoUrl: 'https://youtube.com/@invamax?si=5aj2VVcbw5KCaFhI',
-            status: 'published',
-            createdAt: '2026-09-28'
+                "id": "vid-factory-autonomy",
+                "title": "Factory Autonomy là gì? Mô hình vận hành nhà máy tự chủ",
+                "desc": "Giới thiệu mô hình Factory Autonomy của INVAMAX — xây dựng nhà máy tinh gọn, tự tổ chức, tự phối hợp, giảm phụ thuộc vào cá nhân lãnh đạo và cải tiến liên tục.",
+                "highlights": [
+                        "Bài toán quản trị khi nhà máy mở rộng quy mô và sự khác biệt giữa vận hành tự chủ với tự động hóa.",
+                        "3 nền tảng tư duy: Tư duy Lean, triết lý Vô vi và công nghệ số.",
+                        "3 giá trị cốt lõi: Tinh gọn – Chủ động – Hiệu quả.",
+                        "4 trụ cột xây dựng nhà máy tự chủ: Con người, Quy trình, Công nghệ và Dữ liệu."
+                ],
+                "thumbnail": "https://i.ytimg.com/vi/Jlz1_xgSBGg/maxresdefault.jpg",
+                "duration": "09:03",
+                "views": "24 lượt xem",
+                "timeAgo": "27/11/2026",
+                "videoUrl": "https://www.youtube.com/watch?v=Jlz1_xgSBGg",
+                "status": "published",
+                "createdAt": "2026-11-27"
         },
         {
-            id: 'vid-ai-du-bao-san-xuat',
-            title: 'Ứng dụng AI trong dự báo sản xuất',
-            desc: 'Cách ứng dụng dữ liệu và trí tuệ nhân tạo để nâng cao độ chính xác khi dự báo nhu cầu, lập kế hoạch sản xuất và tối ưu tồn kho.',
-            thumbnail: 'assets/images/resources/vid-ai-pred.jpg',
-            duration: '15:10',
-            views: '18K lượt xem',
-            timeAgo: '1 tháng trước',
-            videoUrl: 'https://youtube.com/@invamax?si=5aj2VVcbw5KCaFhI',
-            status: 'published',
-            createdAt: '2026-09-19'
+                "id": "vid-invamax-pioneer",
+                "title": "INVAMAX — Đơn Vị Tiên Phong Điều Hành Nhà Máy Tại Việt Nam",
+                "desc": "Tổng quan về INVAMAX cùng triết lý \"Xây nền vững – Vận hành nhẹ\": tháo gỡ điểm nghẽn quản trị, 3 giải pháp cốt lõi và kết quả cải tiến thực chiến tại nhà máy.",
+                "highlights": [
+                        "Những điểm nghẽn quản trị phổ biến tại các nhà máy sản xuất hiện nay.",
+                        "3 giải pháp cốt lõi: Tái cấu trúc vận hành, Trực tiếp điều hành nhà máy và Số hóa quản trị.",
+                        "Năng lực thực chiến và kết quả cải tiến đo lường được từ các dự án thực tế."
+                ],
+                "thumbnail": "https://i.ytimg.com/vi/6_6-MhMKeJw/maxresdefault.jpg",
+                "duration": "04:32",
+                "views": "144 lượt xem",
+                "timeAgo": "18/11/2026",
+                "videoUrl": "https://www.youtube.com/watch?v=6_6-MhMKeJw",
+                "status": "published",
+                "createdAt": "2026-11-18"
         },
         {
-            id: 'vid-xay-dung-cost-down',
-            title: 'Cách xây dựng hệ thống Cost Down bền vững',
-            desc: 'Phương pháp thiết lập cơ chế kiểm soát định mức, nhận diện lãng phí và tổ chức chương trình giảm chi phí sản xuất hiệu quả.',
-            thumbnail: 'assets/images/resources/vid-costdown-sys.jpg',
-            duration: '10:45',
-            views: '21K lượt xem',
-            timeAgo: '1 tháng trước',
-            videoUrl: 'https://youtube.com/@invamax?si=5aj2VVcbw5KCaFhI',
-            status: 'published',
-            createdAt: '2026-09-15'
+                "id": "vid-8-loai-lang-phi",
+                "title": "8 loại lãng phí trong sản xuất",
+                "desc": "Nhận diện nhanh 8 loại lãng phí phổ biến ngay tại hiện trường sản xuất (Gemba) — từ tồn kho, chờ đợi, thao tác thừa đến lãng phí trí tuệ và ý tưởng cải tiến của người lao động.",
+                "highlights": [
+                        "7 loại lãng phí kinh điển trong sản xuất tinh gọn (tồn kho, chờ đợi, vận chuyển, thao tác thừa, gia công thừa, sản xuất thừa, phế phẩm).",
+                        "Loại lãng phí thứ 8 trong Lean hiện đại: chưa khai thác hết năng lực và sáng kiến Kaizen của đội ngũ hiện trường."
+                ],
+                "thumbnail": "https://i.ytimg.com/vi/jlvNbLB5gq0/hqdefault.jpg",
+                "duration": "01:20",
+                "views": "56 lượt xem",
+                "timeAgo": "04/11/2026",
+                "videoUrl": "https://www.youtube.com/watch?v=jlvNbLB5gq0",
+                "status": "published",
+                "createdAt": "2026-11-04"
+        },
+        {
+                "id": "vid-chu-ky-60-giay",
+                "title": "Chu kỳ 60 giây: Tại sao chỉ có 35 giây tạo ra giá trị thực?",
+                "desc": "Phân tích Time Study một chu kỳ 60 giây: 35 giây tạo giá trị và 25 giây lãng phí thao tác, chờ đợi — cách Lean giúp giảm tới 42% thời gian chu kỳ mà không ép công nhân làm nhanh hơn.",
+                "highlights": [
+                        "Phân tách 58% thời gian tạo giá trị thực và 42% thời gian lãng phí trong một chu kỳ thao tác.",
+                        "Ứng dụng công thái học, đồng bộ thiết bị và chuẩn hóa thao tác để tăng năng suất bền vững."
+                ],
+                "thumbnail": "https://i.ytimg.com/vi/V7cK-1tAQkc/hqdefault.jpg",
+                "duration": "00:50",
+                "views": "84 lượt xem",
+                "timeAgo": "03/11/2026",
+                "videoUrl": "https://www.youtube.com/watch?v=V7cK-1tAQkc",
+                "status": "published",
+                "createdAt": "2026-11-03"
+        },
+        {
+                "id": "vid-nha-may-ban-ron",
+                "title": "Nhà máy BẬN RỘN chưa chắc đã HIỆU QUẢ?",
+                "desc": "Vì sao nhiều nhà máy tăng ca liên tục nhưng lợi nhuận vẫn mỏng? Khám phá 5 lãng phí vô hình ngốn tới 85% thời gian, chi phí và cách Lean Manufacturing khơi thông dòng chảy sản xuất.",
+                "highlights": [
+                        "Phân biệt giữa sự bận rộn bề ngoài và hiệu suất tạo giá trị thực tế.",
+                        "5 lãng phí vô hình làm xói mòn biên lợi nhuận nhà máy."
+                ],
+                "thumbnail": "https://i.ytimg.com/vi/_vWVqbsVpAw/hqdefault.jpg",
+                "duration": "00:39",
+                "views": "119 lượt xem",
+                "timeAgo": "02/11/2026",
+                "videoUrl": "https://www.youtube.com/watch?v=_vWVqbsVpAw",
+                "status": "published",
+                "createdAt": "2026-11-02"
         }
-    ];
+];
 
     const DEFAULT_TOOLKITS = isEN ? DEFAULT_TOOLKITS_EN : DEFAULT_TOOLKITS_VI;
     const DEFAULT_ARTICLES = isEN ? DEFAULT_ARTICLES_EN : DEFAULT_ARTICLES_VI;
@@ -1265,7 +1359,7 @@ var INVAMAX_TOOLKIT_STORE = (function () {
 
     function extractYouTubeId(url) {
         if (!url || typeof url !== 'string') return null;
-        const match = url.match(/(?:youtu\.be\/|youtube\.com\/(?:embed\/|v\/|watch\?v=|watch\?.+&v=))([\w-]{11})/);
+        const match = url.match(/(?:youtu\.be\/|youtube\.com\/(?:shorts\/|embed\/|v\/|watch\?v=|watch\?.+&v=))([\w-]{11})/);
         return match ? match[1] : null;
     }
 

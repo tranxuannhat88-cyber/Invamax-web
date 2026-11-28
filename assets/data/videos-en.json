@@ -13,46 +13,93 @@
     ],
     "thumbnail": "assets/images/resources/vid-intro.jpg?v=2",
     "duration": "11:07",
-    "views": "32K views",
-    "timeAgo": "1 week ago",
-    "videoUrl": "https://youtu.be/tpELxjjICmg?si=Rk9NVqYH78HhbirR",
+    "views": "93 views",
+    "timeAgo": "Oct 30, 2026",
+    "videoUrl": "https://www.youtube.com/watch?v=tpELxjjICmg",
     "status": "published",
     "createdAt": "2026-10-30"
   },
   {
-    "id": "vid-5-loi-thuong-gap",
-    "title": "5 Common Pitfalls When Implementing Kaizen in Factories",
-    "desc": "Analyzing common mistakes that cause Kaizen and 5S initiatives to lose momentum and how to sustain continuous improvement.",
-    "thumbnail": "assets/images/resources/vid-mistakes.jpg",
-    "duration": "18:20",
-    "views": "24K views",
-    "timeAgo": "3 weeks ago",
-    "videoUrl": "https://youtube.com/@invamax?si=5aj2VVcbw5KCaFhI",
+    "id": "vid-factory-autonomy",
+    "title": "What Is Factory Autonomy? The Self-Sustaining Plant Model",
+    "desc": "Introducing INVAMAX's Factory Autonomy model—building lean, self-organizing, self-coordinating manufacturing plants with minimal key-person dependency.",
+    "highlights": [
+      "Management bottlenecks when scaling and how Factory Autonomy differs from full automation.",
+      "3 foundational pillars: Lean thinking, Wu Wei governance philosophy, and digital technology.",
+      "3 core values: Lean – Proactive – Effective.",
+      "4 operational pillars: People, Process, Technology, and Data."
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/Jlz1_xgSBGg/maxresdefault.jpg",
+    "duration": "09:03",
+    "views": "24 views",
+    "timeAgo": "Nov 27, 2026",
+    "videoUrl": "https://www.youtube.com/watch?v=Jlz1_xgSBGg",
     "status": "published",
-    "createdAt": "2026-09-28"
+    "createdAt": "2026-11-27"
   },
   {
-    "id": "vid-ai-du-bao-san-xuat",
-    "title": "AI Applications in Manufacturing Demand & Scheduling",
-    "desc": "How to leverage data and artificial intelligence to improve demand forecasting accuracy, production scheduling, and inventory optimization.",
-    "thumbnail": "assets/images/resources/vid-ai-pred.jpg",
-    "duration": "15:10",
-    "views": "18K views",
-    "timeAgo": "1 month ago",
-    "videoUrl": "https://youtube.com/@invamax?si=5aj2VVcbw5KCaFhI",
+    "id": "vid-invamax-pioneer",
+    "title": "INVAMAX — Pioneer in Factory Operations Management in Vietnam",
+    "desc": "Corporate overview of INVAMAX and the philosophy \"Solid Foundation – Effortless Operations\": solving plant governance bottlenecks, 3 core solutions, and real factory results.",
+    "highlights": [
+      "Common operational governance bottlenecks facing modern factories.",
+      "3 core solutions: Operational Restructuring, Direct Factory Operations, and Digital Management.",
+      "Hands-on capabilities and measurable improvement outcomes from real projects."
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/6_6-MhMKeJw/maxresdefault.jpg",
+    "duration": "04:32",
+    "views": "144 views",
+    "timeAgo": "Nov 18, 2026",
+    "videoUrl": "https://www.youtube.com/watch?v=6_6-MhMKeJw",
     "status": "published",
-    "createdAt": "2026-09-19"
+    "createdAt": "2026-11-18"
   },
   {
-    "id": "vid-xay-dung-cost-down",
-    "title": "How to Build a Sustainable Cost Down Governance System",
-    "desc": "Methodology for establishing consumption standards, identifying waste, and organizing an effective manufacturing cost-reduction program.",
-    "thumbnail": "assets/images/resources/vid-costdown-sys.jpg",
-    "duration": "10:45",
-    "views": "21K views",
-    "timeAgo": "1 month ago",
-    "videoUrl": "https://youtube.com/@invamax?si=5aj2VVcbw5KCaFhI",
+    "id": "vid-8-loai-lang-phi",
+    "title": "The 8 Types of Waste in Manufacturing",
+    "desc": "Quickly identify the 8 classic shopfloor wastes (Gemba)—from inventory, waiting, and excess motion to underutilized frontline talent and Kaizen ideas.",
+    "highlights": [
+      "The 7 classic Lean wastes: Inventory, Waiting, Transportation, Motion, Overprocessing, Overproduction, and Defects.",
+      "The 8th waste in modern Lean: underutilizing frontline workers' skills and improvement ideas."
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/jlvNbLB5gq0/hqdefault.jpg",
+    "duration": "01:20",
+    "views": "56 views",
+    "timeAgo": "Nov 04, 2026",
+    "videoUrl": "https://www.youtube.com/watch?v=jlvNbLB5gq0",
     "status": "published",
-    "createdAt": "2026-09-15"
+    "createdAt": "2026-11-04"
+  },
+  {
+    "id": "vid-chu-ky-60-giay",
+    "title": "60-Second Cycle: Why Only 35 Seconds Create Real Value?",
+    "desc": "A 60-second Time Study breakdown revealing 35s of direct value-added work vs. 25s of waste—showing how Lean cuts up to 42% of cycle time without rushing workers.",
+    "highlights": [
+      "Breaking down 58% value-added time vs. 42% hidden waste in a single work cycle.",
+      "Applying ergonomics, equipment synchronization, and standardized work to boost productivity."
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/V7cK-1tAQkc/hqdefault.jpg",
+    "duration": "00:50",
+    "views": "84 views",
+    "timeAgo": "Nov 03, 2026",
+    "videoUrl": "https://www.youtube.com/watch?v=V7cK-1tAQkc",
+    "status": "published",
+    "createdAt": "2026-11-03"
+  },
+  {
+    "id": "vid-nha-may-ban-ron",
+    "title": "Is a BUSY Factory Always an EFFICIENT Factory?",
+    "desc": "Why do factories running constant overtime still struggle with thin margins? Discover 5 invisible wastes consuming up to 85% of time and cost, and how Lean restores flow.",
+    "highlights": [
+      "Distinguishing busyness from real value-creating efficiency.",
+      "5 invisible shopfloor wastes eroding factory profitability."
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/_vWVqbsVpAw/hqdefault.jpg",
+    "duration": "00:39",
+    "views": "119 views",
+    "timeAgo": "Nov 02, 2026",
+    "videoUrl": "https://www.youtube.com/watch?v=_vWVqbsVpAw",
+    "status": "published",
+    "createdAt": "2026-11-02"
   }
 ]
