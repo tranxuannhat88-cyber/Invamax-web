@@ -1515,7 +1515,7 @@ var INVAMAX_TOOLKIT_STORE = (function () {
                     <h3 class="vid-title-light">${escapeHTML(vid.title)}</h3>
                     ${vid.desc ? `<p class="vid-desc-light">${escapeHTML(vid.desc)}</p>` : ''}
                     <div class="vid-meta-footer-light">
-                        <span class="vid-meta-item"><i data-lucide="play-circle" style="width: 12px; height: 12px;"></i> ${escapeHTML(viewsText)}</span>
+                        <span class="vid-meta-item"><i data-lucide="youtube" style="width: 12px; height: 12px;"></i> INVAMAX</span>
                         <span class="vid-meta-item"><i data-lucide="clock" style="width: 12px; height: 12px;"></i> ${escapeHTML(timeAgoText)}</span>
                     </div>
                 </div>
