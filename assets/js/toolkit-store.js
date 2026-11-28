@@ -147,26 +147,6 @@ var INVAMAX_TOOLKIT_STORE = (function () {
 ];
     const DEFAULT_VIDEOS_EN = [
         {
-                "id": "vid-lean-intro-12p",
-                "title": "Understanding Lean Manufacturing in 10 Minutes",
-                "desc": "Explore Lean Manufacturing thinking—from the 5 core principles and identifying the 8 wastes to selecting improvement tools and applying them on the factory floor.",
-                "highlights": [
-                        "What is Lean Manufacturing? The true essence of lean production.",
-                        "Distinguishing Value-Added (VA), Necessary Non-Value-Added (NNVA), and Non-Value-Added (NVA) activities.",
-                        "The 5 Lean Principles: Value, Value Stream, Flow, Pull, and Perfection.",
-                        "The 8 common types of waste in manufacturing.",
-                        "Core improvement tools: 5S, Kaizen, Kanban, VSM, SMED, Poka-Yoke, TPM, and 5 Why.",
-                        "Real production line examples & how to start implementing Lean in your enterprise."
-                ],
-                "thumbnail": "assets/images/resources/vid-intro.jpg?v=2",
-                "duration": "11:07",
-                "views": "93 views",
-                "timeAgo": "Oct 30, 2026",
-                "videoUrl": "https://www.youtube.com/watch?v=tpELxjjICmg",
-                "status": "published",
-                "createdAt": "2026-10-30"
-        },
-        {
                 "id": "vid-factory-autonomy",
                 "title": "What Is Factory Autonomy? The Self-Sustaining Plant Model",
                 "desc": "Introducing INVAMAX's Factory Autonomy model—building lean, self-organizing, self-coordinating manufacturing plants with minimal key-person dependency.",
@@ -248,6 +228,26 @@ var INVAMAX_TOOLKIT_STORE = (function () {
                 "videoUrl": "https://www.youtube.com/watch?v=_vWVqbsVpAw",
                 "status": "published",
                 "createdAt": "2026-11-02"
+        },
+        {
+                "id": "vid-lean-intro-12p",
+                "title": "Understanding Lean Manufacturing in 10 Minutes",
+                "desc": "Explore Lean Manufacturing thinking—from the 5 core principles and identifying the 8 wastes to selecting improvement tools and applying them on the factory floor.",
+                "highlights": [
+                        "What is Lean Manufacturing? The true essence of lean production.",
+                        "Distinguishing Value-Added (VA), Necessary Non-Value-Added (NNVA), and Non-Value-Added (NVA) activities.",
+                        "The 5 Lean Principles: Value, Value Stream, Flow, Pull, and Perfection.",
+                        "The 8 common types of waste in manufacturing.",
+                        "Core improvement tools: 5S, Kaizen, Kanban, VSM, SMED, Poka-Yoke, TPM, and 5 Why.",
+                        "Real production line examples & how to start implementing Lean in your enterprise."
+                ],
+                "thumbnail": "assets/images/resources/vid-intro.jpg?v=2",
+                "duration": "11:07",
+                "views": "93 views",
+                "timeAgo": "Oct 30, 2026",
+                "videoUrl": "https://www.youtube.com/watch?v=tpELxjjICmg",
+                "status": "published",
+                "createdAt": "2026-10-30"
         }
 ];
 
@@ -384,26 +384,6 @@ var INVAMAX_TOOLKIT_STORE = (function () {
     // Dữ liệu mặc định 4 video học nhanh tiếng Việt
     const DEFAULT_VIDEOS_VI = [
         {
-                "id": "vid-lean-intro-12p",
-                "title": "Hiểu về Lean Manufacturing trong 10 phút",
-                "desc": "Tìm hiểu tư duy Lean Manufacturing từ 5 nguyên lý nền tảng, cách nhận diện 8 loại lãng phí đến lựa chọn công cụ cải tiến và ứng dụng thực tế trong nhà máy.",
-                "highlights": [
-                        "Lean Manufacturing là gì? Bản chất của sản xuất tinh gọn.",
-                        "Phân biệt hoạt động tạo giá trị (VA), cần thiết nhưng không tạo giá trị (NNVA) và không tạo giá trị (NVA).",
-                        "5 nguyên lý Lean: Value, Value Stream, Flow, Pull và Perfection.",
-                        "8 loại lãng phí thường gặp trong sản xuất.",
-                        "Các công cụ cải tiến: 5S, Kaizen, Kanban, VSM, SMED, Poka-Yoke, TPM và 5 Why.",
-                        "Ví dụ ứng dụng Lean trong dây chuyền sản xuất & cách bắt đầu triển khai tại doanh nghiệp."
-                ],
-                "thumbnail": "assets/images/resources/vid-intro.jpg?v=2",
-                "duration": "11:07",
-                "views": "93 lượt xem",
-                "timeAgo": "30/10/2026",
-                "videoUrl": "https://www.youtube.com/watch?v=tpELxjjICmg",
-                "status": "published",
-                "createdAt": "2026-10-30"
-        },
-        {
                 "id": "vid-factory-autonomy",
                 "title": "Factory Autonomy là gì? Mô hình vận hành nhà máy tự chủ",
                 "desc": "Giới thiệu mô hình Factory Autonomy của INVAMAX — xây dựng nhà máy tinh gọn, tự tổ chức, tự phối hợp, giảm phụ thuộc vào cá nhân lãnh đạo và cải tiến liên tục.",
@@ -485,6 +465,26 @@ var INVAMAX_TOOLKIT_STORE = (function () {
                 "videoUrl": "https://www.youtube.com/watch?v=_vWVqbsVpAw",
                 "status": "published",
                 "createdAt": "2026-11-02"
+        },
+        {
+                "id": "vid-lean-intro-12p",
+                "title": "Hiểu về Lean Manufacturing trong 10 phút",
+                "desc": "Tìm hiểu tư duy Lean Manufacturing từ 5 nguyên lý nền tảng, cách nhận diện 8 loại lãng phí đến lựa chọn công cụ cải tiến và ứng dụng thực tế trong nhà máy.",
+                "highlights": [
+                        "Lean Manufacturing là gì? Bản chất của sản xuất tinh gọn.",
+                        "Phân biệt hoạt động tạo giá trị (VA), cần thiết nhưng không tạo giá trị (NNVA) và không tạo giá trị (NVA).",
+                        "5 nguyên lý Lean: Value, Value Stream, Flow, Pull và Perfection.",
+                        "8 loại lãng phí thường gặp trong sản xuất.",
+                        "Các công cụ cải tiến: 5S, Kaizen, Kanban, VSM, SMED, Poka-Yoke, TPM và 5 Why.",
+                        "Ví dụ ứng dụng Lean trong dây chuyền sản xuất & cách bắt đầu triển khai tại doanh nghiệp."
+                ],
+                "thumbnail": "assets/images/resources/vid-intro.jpg?v=2",
+                "duration": "11:07",
+                "views": "93 lượt xem",
+                "timeAgo": "30/10/2026",
+                "videoUrl": "https://www.youtube.com/watch?v=tpELxjjICmg",
+                "status": "published",
+                "createdAt": "2026-10-30"
         }
 ];
 
@@ -1652,7 +1652,7 @@ var INVAMAX_TOOLKIT_STORE = (function () {
         const vidPag = document.getElementById('video-pagination');
         if (!vidGrid) return;
 
-        const publishedVideos = getVideos().filter(v => v.status !== 'draft');
+        const publishedVideos = getVideos().filter(v => v.status !== 'draft').sort((a, b) => String(b.createdAt || '').localeCompare(String(a.createdAt || '')));
         const totalPages = Math.max(1, Math.ceil(publishedVideos.length / PAGE_SIZE));
         videosCurrentPage = Math.max(1, Math.min(page, totalPages));
 

@@ -1,25 +1,5 @@
 [
   {
-    "id": "vid-lean-intro-12p",
-    "title": "Understanding Lean Manufacturing in 10 Minutes",
-    "desc": "Explore Lean Manufacturing thinking—from the 5 core principles and identifying the 8 wastes to selecting improvement tools and applying them on the factory floor.",
-    "highlights": [
-      "What is Lean Manufacturing? The true essence of lean production.",
-      "Distinguishing Value-Added (VA), Necessary Non-Value-Added (NNVA), and Non-Value-Added (NVA) activities.",
-      "The 5 Lean Principles: Value, Value Stream, Flow, Pull, and Perfection.",
-      "The 8 common types of waste in manufacturing.",
-      "Core improvement tools: 5S, Kaizen, Kanban, VSM, SMED, Poka-Yoke, TPM, and 5 Why.",
-      "Real production line examples & how to start implementing Lean in your enterprise."
-    ],
-    "thumbnail": "assets/images/resources/vid-intro.jpg?v=2",
-    "duration": "11:07",
-    "views": "93 views",
-    "timeAgo": "Oct 30, 2026",
-    "videoUrl": "https://www.youtube.com/watch?v=tpELxjjICmg",
-    "status": "published",
-    "createdAt": "2026-10-30"
-  },
-  {
     "id": "vid-factory-autonomy",
     "title": "What Is Factory Autonomy? The Self-Sustaining Plant Model",
     "desc": "Introducing INVAMAX's Factory Autonomy model—building lean, self-organizing, self-coordinating manufacturing plants with minimal key-person dependency.",
@@ -101,5 +81,25 @@
     "videoUrl": "https://www.youtube.com/watch?v=_vWVqbsVpAw",
     "status": "published",
     "createdAt": "2026-11-02"
+  },
+  {
+    "id": "vid-lean-intro-12p",
+    "title": "Understanding Lean Manufacturing in 10 Minutes",
+    "desc": "Explore Lean Manufacturing thinking—from the 5 core principles and identifying the 8 wastes to selecting improvement tools and applying them on the factory floor.",
+    "highlights": [
+      "What is Lean Manufacturing? The true essence of lean production.",
+      "Distinguishing Value-Added (VA), Necessary Non-Value-Added (NNVA), and Non-Value-Added (NVA) activities.",
+      "The 5 Lean Principles: Value, Value Stream, Flow, Pull, and Perfection.",
+      "The 8 common types of waste in manufacturing.",
+      "Core improvement tools: 5S, Kaizen, Kanban, VSM, SMED, Poka-Yoke, TPM, and 5 Why.",
+      "Real production line examples & how to start implementing Lean in your enterprise."
+    ],
+    "thumbnail": "assets/images/resources/vid-intro.jpg?v=2",
+    "duration": "11:07",
+    "views": "93 views",
+    "timeAgo": "Oct 30, 2026",
+    "videoUrl": "https://www.youtube.com/watch?v=tpELxjjICmg",
+    "status": "published",
+    "createdAt": "2026-10-30"
   }
 ]
