@@ -268,3 +268,6 @@
         margin: 10px 0 !important;
     }
 }
+
+/* Temporarily hide language switcher on UI; i18n logic preserved */
+.lang-switcher { display: none !important; }

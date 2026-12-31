@@ -42,7 +42,7 @@
    - VI: https://invamax.com/vi/factory-operations.html
    - EN: https://invamax.com/en/factory-operations.html
    - Scope: Direct executive interim management or co-management of manufacturing plants, stabilizing SQCD metrics, developing middle management, and transferring sustainable operating capability.
-3. **Digital Factory Operations Platform (Nền tảng số vận hành nhà máy — INVAMAX Factory Platform)**
+3. **Digital Factory Operations Platform (Nền tảng số vận hành nhà máy — INVAMAX FOS)**
    - VI: https://invamax.com/vi/factory-platform.html
    - EN: https://invamax.com/en/factory-platform.html
    - App: https://app.invamax.com

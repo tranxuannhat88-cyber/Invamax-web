@@ -303,8 +303,8 @@ function getUnifiedModalContentHTML(isEn) {
     return `
         <div class="modal-content">
             <button class="modal-close" type="button" onclick="closeContactModal()" aria-label="Đóng">&times;</button>
-            <h2>Đăng ký tư vấn</h2>
-            <p>Vui lòng để lại thông tin, chuyên gia INVAMAX sẽ liên hệ lại với bạn.</p>
+            <h2>Đăng ký tư vấn Nhà máy Tự chủ</h2>
+            <p>Để lại 5 thông tin cơ bản, đội ngũ INVAMAX sẽ liên hệ trao đổi nhanh với bạn.</p>
             
             <form id="leadForm" onsubmit="submitForm(event)">
                 <div style="opacity: 0; position: absolute; top: 0; left: 0; height: 0; width: 0; z-index: -1; overflow: hidden;">
@@ -317,30 +317,8 @@ function getUnifiedModalContentHTML(isEn) {
                         <input type="text" name="hoTen" required>
                     </div>
                     <div class="form-group">
-                        <label>Chức danh *</label>
-                        <input type="text" name="chucDanh" required>
-                    </div>
-                </div>
-                
-                <div class="form-grid">
-                    <div class="form-group">
-                        <label>Số điện thoại *</label>
+                        <label>Số điện thoại / Zalo *</label>
                         <input type="tel" name="soDienThoai" required>
-                    </div>
-                    <div class="form-group">
-                        <label>Email *</label>
-                        <input type="email" name="email" required>
-                    </div>
-                </div>
-                
-                <div class="form-grid">
-                    <div class="form-group">
-                        <label>Tên nhà máy / Công ty *</label>
-                        <input type="text" name="tenNhaMay" required>
-                    </div>
-                    <div class="form-group">
-                        <label>Địa chỉ nhà máy *</label>
-                        <input type="text" name="diaChi" required>
                     </div>
                 </div>
                 
@@ -373,9 +351,35 @@ function getUnifiedModalContentHTML(isEn) {
                 </div>
                 
                 <div class="form-group">
-                    <label>Nội dung cần tư vấn *</label>
+                    <label>Nút thắt lớn nhất hiện tại *</label>
                     <textarea name="noiDung" rows="2" required></textarea>
                 </div>
+
+                <details class="form-optional-details" style="margin: 6px 0 12px; border: 1px solid #e2e8f0; border-radius: 10px; background: #f8fafc; padding: 8px 12px;">
+                    <summary style="cursor: pointer; font-size: 0.82rem; font-weight: 600; color: #475569; list-style: none;">+ Thêm thông tin chi tiết (không bắt buộc)</summary>
+                    <div style="margin-top: 10px;">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Chức danh</label>
+                                <input type="text" name="chucDanh">
+                            </div>
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" name="email">
+                            </div>
+                        </div>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Tên nhà máy / Công ty</label>
+                                <input type="text" name="tenNhaMay">
+                            </div>
+                            <div class="form-group">
+                                <label>Địa chỉ nhà máy</label>
+                                <input type="text" name="diaChi">
+                            </div>
+                        </div>
+                    </div>
+                </details>
                 
                 <button type="submit" id="btnSubmitForm" class="btn btn-orange">
                     Gửi Yêu Cầu Tư Vấn &rarr;
@@ -612,7 +616,13 @@ async function submitForm(e) {
     const formData = new FormData(form);
     const isEn = document.documentElement.lang === 'en' || window.location.pathname.includes('/en/');
     
-    let data = { formType: 'contact' };
+    let data = {
+        formType: 'contact',
+        chucDanh: '',
+        email: '',
+        tenNhaMay: '',
+        diaChi: ''
+    };
     formData.forEach((value, key) => data[key] = value);
     
     // Anti-spam Honeypot & Speed Check

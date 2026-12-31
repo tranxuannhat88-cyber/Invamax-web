@@ -34,7 +34,7 @@
     
     
     <link rel="stylesheet" href="../assets/css/style.css?v=18">
-    <link rel="stylesheet" href="../assets/css/navbar.css?v=13">
+    <link rel="stylesheet" href="../assets/css/navbar.css?v=14">
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -557,31 +557,27 @@
 <nav class="navbar">
         <div class="container">
             <a href="/" class="logo">INVA<span>MAX</span></a>
-            <div class="nav-links">
+                        <div class="nav-links">
                 <div class="nav-item"><a href="/" class="nav-title">Trang chủ</a></div>
-                <div class="nav-item">    
-                    <a href="#" class="nav-title">Giải pháp <i data-lucide="chevron-down" style="width: 14px; height: 14px;"></i></a>
+                <div class="nav-item">
+                    <a href="/#giai-phap" class="nav-title">Giải pháp <i data-lucide="chevron-down" style="width: 14px; height: 14px;"></i></a>
                     <div class="nav-dropdown">
-                        <a href="factory-restructuring.html">Tái cấu trúc & nâng cấp vận hành</a>
-                        <a href="factory-operations.html">Điều hành Nhà máy</a>
-                        <a href="factory-platform.html">Nền tảng số vận hành nhà máy</a>
+                        <a href="factory-restructuring.html">Tầng 1: Chuẩn hóa nền tảng tự chủ</a>
+                        <a href="factory-platform.html">Tầng 2: Nền tảng số INVAMAX FOS</a>
+                        <a href="factory-operations.html">Tầng 3: Điều hành chuyển giao tự chủ</a>
                     </div>
                 </div>
-                <div class="nav-item"><a href="capabilities.html" class="nav-title">Năng lực</a></div>
-                <div class="nav-item"><a href="tin-tuc.html" class="nav-title">Sự kiện</a></div>
-                <div class="nav-item"><a href="case-studies.html" class="nav-title">Case Study</a></div>
-                <div class="nav-item"><a href="insights.html" class="nav-title">Tri thức</a></div>
-                <div class="nav-item"><a href="about.html" class="nav-title">Triết lý INVAMAX</a></div>
-                
-                <div class="lang-switcher">
-                        <a href="/" onclick="switchLanguage('vi');" class="active" style="display: flex; align-items: center; gap: 4px;">
-                            <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Flag_of_Vietnam.svg" width="16" height="11" style="border-radius: 2px;" alt="VN">Tiếng Việt
-                        </a>
-                        <span style="color: rgba(255,255,255,0.25);">/</span>
-                        <a href="/en/" onclick="switchLanguage('en');" style="display: flex; align-items: center; gap: 4px; opacity: 0.75;">
-                            <img src="https://upload.wikimedia.org/wikipedia/en/a/a4/Flag_of_the_United_States.svg" width="16" height="11" style="border-radius: 2px;" alt="EN">English
-                        </a>
+                <div class="nav-item"><a href="factory-platform.html" class="nav-title active">Nền tảng số</a></div>
+                <div class="nav-item">
+                    <a href="about.html" class="nav-title">Triết lý &amp; Tri thức <i data-lucide="chevron-down" style="width: 14px; height: 14px;"></i></a>
+                    <div class="nav-dropdown">
+                        <a href="about.html">Triết lý INVAMAX</a>
+                        <a href="insights.html">Tri thức quản trị</a>
                     </div>
+                </div>
+                <div class="nav-item">
+                    <a href="/#lien-he" class="nav-cta-btn" onclick="openContactModal(); return false;">Liên hệ tư vấn <span>&rarr;</span></a>
+                </div>
             </div>
             <button class="mobile-menu-btn" aria-label="Mở menu"><i data-lucide="menu"></i></button>
         </div>
@@ -811,7 +807,7 @@
                 
                 <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
                     <a href="../vi/factory-restructuring.html" class="btn btn-primary">Tìm hiểu Chuyển đổi Mô hình Vận hành <i data-lucide="arrow-right" style="width: 18px; margin-left: 8px;"></i></a>
-                    <a href="#" onclick="openContactModal(); return false;" class="btn btn-outline" style="border: 1px solid rgba(255, 102, 0, 0.4);">Trao đổi với INVAMAX</a>
+                    <a href="/#lien-he" onclick="openContactModal(); return false;" class="btn btn-outline" style="border: 1px solid rgba(255, 102, 0, 0.4);">Trao đổi với INVAMAX</a>
                 </div>
             </div>
         
@@ -844,7 +840,7 @@
                 <h4>Giải pháp</h4>
                 <a href="factory-restructuring.html">Tái cấu trúc & nâng cấp vận hành</a>
                 <a href="factory-operations.html">Điều hành nhà máy</a>
-                <a href="https://app.invamax.com/" target="_blank" rel="noopener">INVAMAX Factory Platform</a>
+                <a href="https://app.invamax.com/" target="_blank" rel="noopener">INVAMAX FOS</a>
             </div>
             <div>
                 <h4>Về chúng tôi</h4>
@@ -991,7 +987,7 @@
         </div>
     </div>
 
-    <script src="../assets/js/main.js?v=6"></script>
+    <script src="../assets/js/main.js?v=7"></script>
     <script>
         lucide.createIcons({ attrs: { "stroke-width": 1 } });
         

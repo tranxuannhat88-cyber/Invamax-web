@@ -1043,4 +1043,356 @@ footer{padding:46px 0 22px;background:var(--iv-dark)}.footer-grid{grid-template-
     }
 }
 
+/* ========================================================
+   FACTORY AUTONOMY REPOSITIONING STYLES (v13)
+   ======================================================== */
+.hero-motto {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 24px;
+    padding-left: 12px;
+    border-left: 3px solid var(--iv-orange, #FF6900);
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.01em;
+}
+.hero-motto em {
+    font-style: normal;
+    color: var(--iv-orange, #FF6900);
+}
+
+/* 3 SME Pain Points Section */
+.pain-points {
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--iv-border, #DDE5E1);
+    padding: 68px 0;
+}
+.pain-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 36px;
+}
+.pain-card {
+    background: var(--iv-light, #F5F7F6);
+    border: 1px solid var(--iv-border, #DDE5E1);
+    border-radius: var(--iv-radius-card, 16px);
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.pain-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(255, 105, 0, 0.45);
+    box-shadow: 0 14px 32px rgba(11, 33, 26, 0.07);
+}
+.pain-card-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.pain-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: var(--iv-color-orange-tint, #FFF1E8);
+    color: var(--iv-orange, #FF6900);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.pain-num {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    color: var(--iv-orange, #FF6900);
+    text-transform: uppercase;
+}
+.pain-card h3 {
+    font-size: 18px;
+    line-height: 1.35;
+    font-weight: 700;
+    color: var(--iv-dark, #0B211A);
+    margin: 4px 0 0;
+}
+.pain-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--iv-muted, #667085);
+    margin: 0;
+}
+
+/* 1 Model - 3 Sequential Tiers (Solutions) */
+.tier-flow {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 28px minmax(0, 1.08fr) 28px minmax(0, 1fr);
+    gap: 14px;
+    align-items: stretch;
+    margin-top: 38px;
+}
+.tier-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--iv-orange, #FF6900);
+    font-size: 24px;
+    font-weight: 800;
+    user-select: none;
+}
+.tier-card {
+    background: #ffffff;
+    border: 1px solid var(--iv-border, #DDE5E1);
+    border-radius: var(--iv-radius-card, 16px);
+    padding: 28px 24px 26px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    box-shadow: 0 10px 28px rgba(11, 33, 26, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.tier-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 38px rgba(11, 33, 26, 0.1);
+}
+.tier-card.tier-core {
+    background: var(--iv-dark, #0B211A);
+    border: 2px solid var(--iv-orange, #FF6900);
+    color: #ffffff;
+    box-shadow: 0 20px 44px rgba(11, 33, 26, 0.18);
+}
+.tier-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+.tier-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    background: var(--iv-color-orange-tint, #FFF1E8);
+    color: var(--iv-orange, #FF6900);
+}
+.tier-card.tier-core .tier-tag {
+    background: var(--iv-orange, #FF6900);
+    color: #ffffff;
+}
+.tier-duration {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--iv-muted, #667085);
+}
+.tier-card.tier-core .tier-duration {
+    color: #cbd5e1;
+}
+.tier-card h3 {
+    font-size: 19px;
+    line-height: 1.35;
+    font-weight: 800;
+    color: var(--iv-dark, #0B211A);
+    margin: 0 0 12px;
+}
+.tier-card.tier-core h3 {
+    color: #ffffff;
+}
+.tier-card p {
+    font-size: 13.5px;
+    line-height: 1.72;
+    color: var(--iv-muted, #667085);
+    margin: 0 0 18px;
+    flex: 1;
+}
+.tier-card.tier-core p {
+    color: #d6e0db;
+}
+.tier-points {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.tier-points li {
+    position: relative;
+    padding-left: 20px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--iv-text, #111827);
+}
+.tier-card.tier-core .tier-points li {
+    color: #f1f5f9;
+}
+.tier-points li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--iv-orange, #FF6900);
+    font-weight: 800;
+}
+.tier-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--iv-orange, #FF6900);
+    margin-top: auto;
+    transition: transform 0.2s ease;
+}
+.tier-link:hover {
+    transform: translateX(3px);
+}
+.tier-card.tier-core .tier-link {
+    color: #ff944d;
+}
+
+/* 3 Foundations -> 3 Values Grid */
+.pillars-3-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+}
+.pillar-3-card {
+    background: #ffffff;
+    border: 1px solid var(--iv-border, #DDE5E1);
+    border-radius: var(--iv-radius-card, 16px);
+    padding: 30px 26px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 26px rgba(11, 33, 26, 0.05);
+}
+.pillar-3-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+.pillar-3-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: var(--iv-color-orange-tint, #FFF1E8);
+    color: var(--iv-orange, #FF6900);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.pillar-3-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: var(--iv-dark, #0B211A);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+.pillar-3-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--iv-orange, #FF6900);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 6px;
+}
+.pillar-3-card h3 {
+    font-size: 20px;
+    line-height: 1.3;
+    font-weight: 800;
+    color: var(--iv-dark, #0B211A);
+    margin: 0 0 12px;
+}
+.pillar-3-card p {
+    font-size: 14px;
+    line-height: 1.72;
+    color: var(--iv-muted, #667085);
+    margin: 0 0 16px;
+    flex: 1;
+}
+.pillar-3-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--iv-orange, #FF6900);
+    margin-top: auto;
+}
+.pillar-3-link:hover {
+    text-decoration: underline;
+}
+
+/* Optional Details Accordion in Contact Modal */
+.form-optional-details {
+    margin: 6px 0 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #f8fafc;
+    padding: 8px 12px;
+}
+.form-optional-details summary {
+    cursor: pointer;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #475569;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.form-optional-details summary::-webkit-details-marker {
+    display: none;
+}
+.form-optional-details summary::after {
+    content: '+';
+    font-size: 1rem;
+    font-weight: 700;
+    color: #FF6900;
+}
+.form-optional-details[open] summary::after {
+    content: '−';
+}
+.form-optional-body {
+    margin-top: 10px;
+}
+
+/* Temporarily hide language switcher on UI while keeping i18n logic intact */
+.lang-switcher {
+    display: none !important;
+}
+
+@media (max-width: 980px) {
+    .pain-grid,
+    .pillars-3-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .tier-flow {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    .tier-arrow {
+        transform: rotate(90deg);
+        height: 26px;
+    }
+}
+
+
 

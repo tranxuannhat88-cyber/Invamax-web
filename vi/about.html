@@ -42,7 +42,7 @@
     
     <link rel="icon" type="image/jpeg" href="../assets/images/favicon.jpg">
     <link rel="stylesheet" href="../assets/css/style.css?v=18">
-    <link rel="stylesheet" href="../assets/css/navbar.css?v=13">
+    <link rel="stylesheet" href="../assets/css/navbar.css?v=14">
     <link rel="stylesheet" href="../assets/css/invamax-philosophy-v3.css?v=25">
     
     
@@ -97,31 +97,27 @@
     <nav class="navbar">
         <div class="container">
             <a href="/" class="logo">INVA<span>MAX</span></a>
-            <div class="nav-links">
+                        <div class="nav-links">
                 <div class="nav-item"><a href="/" class="nav-title">Trang chủ</a></div>
-                <div class="nav-item">    
-                    <a href="#" class="nav-title">Giải pháp <i data-lucide="chevron-down" style="width: 14px; height: 14px;"></i></a>
+                <div class="nav-item">
+                    <a href="/#giai-phap" class="nav-title">Giải pháp <i data-lucide="chevron-down" style="width: 14px; height: 14px;"></i></a>
                     <div class="nav-dropdown">
-                        <a href="factory-restructuring.html">Tái cấu trúc & nâng cấp vận hành</a>
-                        <a href="factory-operations.html">Điều hành Nhà máy</a>
-                        <a href="factory-platform.html">Nền tảng số vận hành nhà máy</a>
+                        <a href="factory-restructuring.html">Tầng 1: Chuẩn hóa nền tảng tự chủ</a>
+                        <a href="factory-platform.html">Tầng 2: Nền tảng số INVAMAX FOS</a>
+                        <a href="factory-operations.html">Tầng 3: Điều hành chuyển giao tự chủ</a>
                     </div>
                 </div>
-                <div class="nav-item"><a href="capabilities.html" class="nav-title">Năng lực</a></div>
-                <div class="nav-item"><a href="tin-tuc.html" class="nav-title">Sự kiện</a></div>
-                <div class="nav-item"><a href="case-studies.html" class="nav-title">Case Study</a></div>
-                <div class="nav-item"><a href="insights.html" class="nav-title">Tri thức</a></div>
-                <div class="nav-item"><a href="about.html" class="nav-title active">Triết lý INVAMAX</a></div>
-                
-                <div class="lang-switcher">
-                        <a href="/" onclick="switchLanguage('vi');" class="active" style="display: flex; align-items: center; gap: 4px;">
-                            <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Flag_of_Vietnam.svg" width="16" height="11" style="border-radius: 2px;" alt="VN">Tiếng Việt
-                        </a>
-                        <span style="color: rgba(255,255,255,0.25);">/</span>
-                        <a href="/en/" onclick="switchLanguage('en');" style="display: flex; align-items: center; gap: 4px; opacity: 0.75;">
-                            <img src="https://upload.wikimedia.org/wikipedia/en/a/a4/Flag_of_the_United_States.svg" width="16" height="11" style="border-radius: 2px;" alt="EN">English
-                        </a>
+                <div class="nav-item"><a href="factory-platform.html" class="nav-title">Nền tảng số</a></div>
+                <div class="nav-item">
+                    <a href="about.html" class="nav-title active">Triết lý &amp; Tri thức <i data-lucide="chevron-down" style="width: 14px; height: 14px;"></i></a>
+                    <div class="nav-dropdown">
+                        <a href="about.html">Triết lý INVAMAX</a>
+                        <a href="insights.html">Tri thức quản trị</a>
                     </div>
+                </div>
+                <div class="nav-item">
+                    <a href="/#lien-he" class="nav-cta-btn" onclick="openContactModal(); return false;">Liên hệ tư vấn <span>&rarr;</span></a>
+                </div>
             </div>
             <button class="mobile-menu-btn" aria-label="Mở menu"><i data-lucide="menu"></i></button>
         </div>
@@ -362,12 +358,31 @@
         <section class="ivp3-section ivp3-natural" id="ivp3-natural">
             <div class="ivp3-shell ivp3-natural-grid">
                 <div class="ivp3-copy-block">
-                    <div class="ivp3-section-index"><span>03</span><b>TRIẾT LÝ INVAMAX</b></div>
+                    <div class="ivp3-section-index"><span>03</span><b>TRIẾT LÝ INVAMAX · FACTORY AUTONOMY</b></div>
                     <h2 style="color: #0f172a !important;">
-                        <span class="nowrap-desktop" style="display: block; color: #0f172a !important;">Triết lý <span style="color: #ef6d1c !important;">thuận tự nhiên</span></span>
-                        <span class="nowrap-desktop" style="display: block; color: #0f172a !important;">trong hệ thống sản xuất</span>
+                        <span class="nowrap-desktop" style="display: block; color: #0f172a !important;">Nhà máy Tự chủ &amp; <span style="color: #ef6d1c !important;">Tư tưởng Vô vi</span></span>
+                        <span class="nowrap-desktop" style="display: block; color: #0f172a !important;">trong quản trị sản xuất</span>
                     </h2>
-                    <p>Hiệu quả cao không đồng nghĩa với áp lực cao. INVAMAX theo đuổi triết lý Thuận tự nhiên: thiết kế hệ thống sản xuất phù hợp với quy luật vận hành thực tế, khả năng của con người và dòng chảy của công việc.</p>
+                    <p>INVAMAX xây dựng mô hình <strong>Factory Autonomy (Nhà máy tự chủ)</strong> dựa trên <strong>3 nền tảng</strong>: <strong>Quản trị sản xuất Lean</strong> (&rarr; <em>Tinh gọn</em>), <strong>Tư tưởng Vô vi</strong> (&rarr; <em>Chủ động</em>) và <strong>Công nghệ số &amp; AI qua INVAMAX FOS</strong> (&rarr; <em>Hiệu quả</em>).</p>
+                    <p style="margin-top: 12px;">Trong quản trị nhà máy, <strong>Tư tưởng Vô vi</strong> hoàn toàn <em>không phải</em> là buông lỏng hay thụ động mặc kệ hiện trường. Ngược lại, đó là việc lãnh đạo chủ động <strong>thiết kế luật chơi, tiêu chuẩn vận hành, phân quyền rõ ràng và ngưỡng ngoại lệ</strong> để hệ thống tự chạy êm hàng ngày &mdash; thay vì sếp phải vi quản lý từng đầu việc nhỏ.</p>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin: 0 0 28px; grid-column: 1 / -1;">
+                    <div style="background: #fff5f5; border: 1px solid #fecaca; border-radius: 14px; padding: 20px 22px;">
+                        <h3 style="margin: 0 0 10px; font-size: 15px; font-weight: 800; color: #b91c1c;">Tư tưởng Vô vi KHÔNG PHẢI LÀ:</h3>
+                        <ul style="margin: 0; padding-left: 18px; font-size: 13.5px; line-height: 1.65; color: #475569;">
+                            <li>Buông lỏng kiểm soát hay thả nổi hiện trường sản xuất.</li>
+                            <li>Thụ động chờ sự cố xảy ra mới xử lý chữa cháy.</li>
+                            <li>Tự động hóa thay thế toàn bộ con người bằng robot.</li>
+                        </ul>
+                    </div>
+                    <div style="background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 14px; padding: 20px 22px;">
+                        <h3 style="margin: 0 0 10px; font-size: 15px; font-weight: 800; color: #15803d;">Tư tưởng Vô vi TRONG QUẢN TRỊ LÀ:</h3>
+                        <ul style="margin: 0; padding-left: 18px; font-size: 13.5px; line-height: 1.65; color: #334155;">
+                            <li>Xây nền chuẩn (Lean), phân quyền rõ ràng và thiết lập luật chơi minh bạch.</li>
+                            <li>Quản trị bằng hệ thống &amp; ngoại lệ: bình thường hệ thống tự vận hành, chỉ cảnh báo đúng lúc có lệch chuẩn qua <strong>INVAMAX FOS</strong>.</li>
+                            <li>Giải phóng lãnh đạo khỏi vi quản lý để tập trung vào chiến lược và tăng trưởng.</li>
+                        </ul>
+                    </div>
                 </div>
                 <div class="ivp3-before-after">
                     <article class="state-card state-bad">
@@ -410,7 +425,7 @@
                         <span class="nowrap-desktop" style="display: block; color: #ffffff !important;">con người làm việc bớt áp lực hơn.</span>
                     </h2>
                     <p>Mục tiêu của chúng tôi không phải là tư vấn quản trị sản xuất Lean. Chúng tôi đồng hành cùng doanh nghiệp để xây dựng chiến lược đúng, phát triển đội ngũ và thiết kế hệ thống vận hành hiệu quả, phù hợp với thực tế của từng nhà máy.</p>
-                    <a class="ivp3-btn ivp3-btn-primary" href="#" onclick="openContactModal(); return false;">Liên hệ với INVAMAX <span style="margin-left: 4px;">→</span></a>
+                    <a class="ivp3-btn ivp3-btn-primary" href="/#lien-he" onclick="openContactModal(); return false;">Liên hệ với INVAMAX <span style="margin-left: 4px;">→</span></a>
                 </div>
                 <div class="ivp3-closing-panel">
                     <span></span>
@@ -445,7 +460,7 @@
                 <h4>Giải pháp</h4>
                 <a href="factory-restructuring.html">Tái cấu trúc & nâng cấp vận hành</a>
                 <a href="factory-operations.html">Điều hành nhà máy</a>
-                <a href="https://app.invamax.com/" target="_blank" rel="noopener">INVAMAX Factory Platform</a>
+                <a href="https://app.invamax.com/" target="_blank" rel="noopener">INVAMAX FOS</a>
             </div>
             <div>
                 <h4>Về chúng tôi</h4>
@@ -585,7 +600,7 @@
         </div>
     </div>
 
-    <script src="../assets/js/main.js?v=6"></script>
+    <script src="../assets/js/main.js?v=7"></script>
     <script>
         lucide.createIcons();
     </script>
